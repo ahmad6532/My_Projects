@@ -23,11 +23,9 @@ Welcome to my project showcase — a collection of **real-world applications** I
 
 | Project Name              | Description |
 |--------------------------|-------------|
-| **Content Craft**         | A CMS platform for creating and managing content-rich pages with real-time preview. |
+| **HBL Attendance Management System**         | A centralized HRMS platform for managing HBL employees' daily routines, attendance records, and salary information. |
 | **Fast Travel Solutions** | A vehicle booking and fleet management app with dynamic fares, real-time tracking, and vendor dashboards. |
-| **Hostel Management**     | Complete solution for managing hostel facilities, students, room allocations, and fee tracking. |
 | **Motul**                 | Business dashboard for Motul oil distributors with analytics on training, content views, and user engagement. |
-| **Order Management System** | Streamlines product orders, status tracking, delivery reports, and stock insights. |
 | **Plantify**              | AI-based plant identifier using uploaded leaf/flower image + GPT chat support + seasonal plant data. |
 | **QI Tech**               | Quality improvement system with public complaint forms, case assignment, and organization-wide tracking. |
 | **Touch Won**             | Sweepstakes game admin panel for credits, player management, shift logs, and vendor-wise tracking. |
