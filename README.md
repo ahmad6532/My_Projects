@@ -36,18 +36,19 @@ Welcome to my project showcase — a collection of **real-world applications** I
 
 ## 🧠 Skills & Expertise
 
+
 ### 💻 Languages & Programming Concepts
 ![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![OOP](https://img.shields.io/badge/OOP-Object--Oriented%20Programming-8A2BE2?style=for-the-badge)
+![OOP](https://img.shields.io/badge/OOP-Object--Oriented%20Programming-8A2BE2?style=for-the-badge&logo=thealgorithms&logoColor=white)
 
 ### 🧰 Frameworks & Libraries
 ![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
 ![Livewire](https://img.shields.io/badge/Livewire-4E1A85?style=for-the-badge&logo=livewire&logoColor=white)
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![jQuery](https://img.shields.io/badge/jQuery-0769AD?style=for-the-badge&logo=jquery&logoColor=white)
-![AJAX](https://img.shields.io/badge/AJAX-007FFF?style=for-the-badge&logoColor=white)
+![AJAX](https://img.shields.io/badge/AJAX-Asynchronous%20JavaScript-007FFF?style=for-the-badge&logo=javascript&logoColor=white)
 ![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
 
 ### 🛠 Tools & Platforms
@@ -62,7 +63,7 @@ Welcome to my project showcase — a collection of **real-world applications** I
 ![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white)
 ![Stripe](https://img.shields.io/badge/Stripe-635BFF?style=for-the-badge&logo=stripe&logoColor=white)
 ![Google Maps](https://img.shields.io/badge/Google%20Maps-4285F4?style=for-the-badge&logo=googlemaps&logoColor=white)
-![ZKTeco](https://img.shields.io/badge/ZKTeco-7FB800?style=for-the-badge&logoColor=white)
+![ZKTeco](https://img.shields.io/badge/ZKTeco-Biometric%20Technology-7FB800?style=for-the-badge&logo=biometrics&logoColor=white)
 
 ---
 
