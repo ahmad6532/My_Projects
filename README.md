@@ -95,5 +95,5 @@ I’m actively looking for freelance or full-time opportunities!
 
 
 ---
-> 🔥 *“Software is a tool. I build to solve problems, not just to code.”*  
+> 🔥 *“More than code, a passion for creation.”*  
 > — Muhammad Ahmad
